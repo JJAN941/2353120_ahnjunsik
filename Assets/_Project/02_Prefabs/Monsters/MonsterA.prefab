@@ -190,6 +190,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 708562abdd88489880ef255db418bd5f, type: 3}
   - {fileID: 21300000, guid: c207956a914b4a02bb1ae40b2a36740c, type: 3}
   - {fileID: 21300000, guid: c47be02a12214d14a1d10ff5e23b0cc7, type: 3}
+  - {fileID: 21300000, guid: 599f10bca1dcf8c4f86944c51cf735be, type: 3}
+  - {fileID: 21300000, guid: 035612f775dc9f0438dd4859a5b06ae5, type: 3}
+  - {fileID: 21300000, guid: 18c9268a8a13f734099aa22841988a93, type: 3}
   idleFrameTimes:
   - 0.1667
   - 0.1667
