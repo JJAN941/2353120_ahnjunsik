@@ -148,7 +148,7 @@ MonoBehaviour:
   defaultFramesPerSecond: 8
   spriteRenderer: {fileID: 4362200026826129891}
   idleFrames:
-  - {fileID: 21300000, guid: a7467b59809c7e043aae9c171db81c2b, type: 3}
+  - {fileID: 21300000, guid: f113517ae18c71d4a8a0df2bd07e7849, type: 3}
   - {fileID: 21300000, guid: caceb2f9b2c69c542bb65597eec0b77b, type: 3}
   - {fileID: 21300000, guid: 9f4a647f107f0c1459d8e6a328302cf8, type: 3}
   - {fileID: 21300000, guid: 0d501a0e592e728419502a0fbee5c270, type: 3}
@@ -254,10 +254,10 @@ MonoBehaviour:
     volume: 1
     pitchVariance: 0.05
   hitSfx:
-    clip: {fileID: 8300000, guid: 61e37d32b9097114e9d5f6743f937bad, type: 3}
+    clip: {fileID: 8300000, guid: d88a086099712804490db742a1dbaaa7, type: 3}
     volume: 1
     pitchVariance: 0.05
   deathSfx:
-    clip: {fileID: 8300000, guid: 0eba511020b5d1f468d6085b6e39c9ee, type: 3}
+    clip: {fileID: 8300000, guid: d4d7d50cc9b2e1f41a0487456356ad2f, type: 3}
     volume: 1
     pitchVariance: 0.05
